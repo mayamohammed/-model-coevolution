@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<company:Employee xmi:version="2.0" 
+    xmlns:xmi="http://www.omg.org/XMI" 
+    xmlns:company="http://techcorp.com/hr/v1"
+    firstName="Amelia" 
+    lastName="Nicolas" 
+    email="amelia.nicolas@techcorp.com" 
+    salary="56446.55" 
+    department="Recherche"/>

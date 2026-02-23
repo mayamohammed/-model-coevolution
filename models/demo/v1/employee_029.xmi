@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<company:Employee xmi:version="2.0" 
+    xmlns:xmi="http://www.omg.org/XMI" 
+    xmlns:company="http://techcorp.com/hr/v1"
+    firstName="Emma" 
+    lastName="Guerin" 
+    email="emma.guerin@techcorp.com" 
+    salary="43627.14" 
+    department="Qualite"/>

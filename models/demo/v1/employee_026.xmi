@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<company:Employee xmi:version="2.0" 
+    xmlns:xmi="http://www.omg.org/XMI" 
+    xmlns:company="http://techcorp.com/hr/v1"
+    firstName="Zack" 
+    lastName="Andre" 
+    email="zack.andre@techcorp.com" 
+    salary="38565.59" 
+    department="Finance"/>

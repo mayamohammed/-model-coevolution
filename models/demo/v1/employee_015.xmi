@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<company:Employee xmi:version="2.0" 
+    xmlns:xmi="http://www.omg.org/XMI" 
+    xmlns:company="http://techcorp.com/hr/v1"
+    firstName="Oscar" 
+    lastName="Fournier" 
+    email="oscar.fournier@techcorp.com" 
+    salary="51072.80" 
+    department="Ressources Humaines"/>

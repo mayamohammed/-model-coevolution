@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<company:Employee xmi:version="2.0" 
+    xmlns:xmi="http://www.omg.org/XMI" 
+    xmlns:company="http://techcorp.com/hr/v1"
+    firstName="Ethan" 
+    lastName="Moreau" 
+    email="ethan.moreau@techcorp.com" 
+    salary="35393.95" 
+    department="Ressources Humaines"/>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<company:Employee xmi:version="2.0" 
+    xmlns:xmi="http://www.omg.org/XMI" 
+    xmlns:company="http://techcorp.com/hr/v1"
+    firstName="Paula" 
+    lastName="Girard" 
+    email="paula.girard@techcorp.com" 
+    salary="59447.35" 
+    department="Finance"/>

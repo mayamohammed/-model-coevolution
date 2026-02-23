@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<company:Employee xmi:version="2.0" 
+    xmlns:xmi="http://www.omg.org/XMI" 
+    xmlns:company="http://techcorp.com/hr/v1"
+    firstName="Ian" 
+    lastName="Lefebvre" 
+    email="ian.lefebvre@techcorp.com" 
+    salary="87149.46" 
+    department="Qualite"/>
